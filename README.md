@@ -6,11 +6,11 @@ Estudante de **Sistemas de Informação** (Universidade Cruzeiro do Sul, conclus
 
 ### 🚀 Projetos
 
+**[Portal intranet com área restrita, documentos e estatísticas](https://github.com/felipegobbo12345-thor/portal-intranet-documentos-estatisticas)** · código aberto (versão de demonstração com dados fictícios)
+Portal de uma unidade de policiamento rodoviário: mapa interativo (Leaflet) com busca por rodovia e km, acervo de documentos com busca no texto dos PDFs, área restrita em PHP + MySQL com níveis de acesso, auditoria e senhas com Argon2id, e painel de estatísticas alimentado por planilha. Próximo passo: assistente com IA (RAG) sobre o acervo.
+
 **[Editalize Concursos](https://editalizeconcursos.com)** · produto próprio, no ar e com vendas reais
 Plataforma web de questões e simulados para o concurso de Escrevente Técnico Judiciário do TJ-SP: edital em 11 disciplinas, banco de questões comentadas, simulado de 70 questões, área de login, integração de pagamento com a Hotmart e liberação automática de acesso.
-
-**Portal Intranet do Comando de Policiamento Rodoviário (PMESP)** · uso interno
-Portal web com mapa interativo de batalhões e bases, busca por rodovia e km e busca de texto em documentos internos. Código não publicado por ser sistema interno.
 
 ### 🧠 Estudando agora
 - IA generativa e LLMs
@@ -18,7 +18,7 @@ Portal web com mapa interativo de batalhões e bases, busca por rodovia e km e b
 - Python e LangChain
 
 ### 🛠️ Tecnologias
-`JavaScript` · `HTML/CSS` · `Next.js` · `Node.js` · `Vercel` · `Google Cloud` · `Hostinger` · `Hotmart` · `Jira`
+`JavaScript` · `TypeScript` · `Astro` · `Tailwind CSS` · `HTML/CSS` · `PHP` · `MySQL` · `PostgreSQL` · `Node.js` · `Leaflet` · `Nginx` · `Google Cloud` · `Hostinger` · `Hotmart` · `Jira`
 
 ### 📫 Contato
 [LinkedIn](https://www.linkedin.com/in/felipe-gobbo-155b57269/) · [Editalize](https://editalizeconcursos.com)
